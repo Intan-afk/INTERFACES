@@ -7,18 +7,18 @@ import java.util.List;
 
 public class App {
     public static void main(String[] args) {
-        List<Payable> accountsPayable = new ArrayList<>();
+        List<Payable> Payable = new ArrayList<>();
 
-        accountsPayable.add(new SalariedEmployee("Alice Smith", "E001", 1200.00));
-        accountsPayable.add(new Invoice("Widget-99", 5, 20.00));
-        accountsPayable.add(new SalariedEmployee("Bob Jones", "E002", 1500.00));
-        accountsPayable.add(new Invoice("Hammer-01", 2, 15.50));
+        Payable.add(new SalariedEmployee("Alice Smith", "E001", 1200.00));
+        Payable.add(new Invoice("Widget-99", 5, 20.00));
+        Payable.add(new SalariedEmployee("Bob Jones", "E002", 1500.00));
+        Payable.add(new Invoice("Hammer-01", 2, 15.50));
 
-        System.out.println("Processing Payments:\n---------------------");
+        System.out.println("Proses pembayaran untuk semua item yang dapat dibayar:");
 
-        for (Payable item : accountsPayable) {
-            // Polymorphism: Java knows which version of getPaymentAmount() to call!
-            System.out.printf("Payment due: $%.2f%n", item.getPaymentAmount());
+        for (Payable p : Payable) {
+    
+            System.out.printf("Payment due: $%.2f%n", p.getPaymentAmount());
         }
     }
 }

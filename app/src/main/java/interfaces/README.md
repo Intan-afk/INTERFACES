@@ -1,0 +1,2 @@
+penjelasan:
+saya pilih interface payable karena Employee dan Invoice sama-sama membutuhkan method untuk menghitung pembayaran,dan juga payable lebih bagus dibanding Discountable karena fokusnya langsung pada tujuan utama yaitu menghitung jumlah pembayaran akhir, sehingga lebih simple
